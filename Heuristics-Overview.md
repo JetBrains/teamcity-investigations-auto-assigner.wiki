@@ -1,6 +1,6 @@
 | Order | Name                         | Description of Heuristic                                                                                                                                               |
 |-------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1     | Only One Committer Heuristic | Assign an investigation to a user, if there are no other committers but him.                                                                                           |
-| 2     | Detect Broken File Heuristic | Assign an investigation to a user, if there are no other committers but him that changed a "broken" file. The "broken" file is which could probably cause this failure. |
-| 3     | Default User Heuristic       | Assign an investigation to a default responsible user.                                                                                                                 |
+| 1     | Only One Committer Heuristic | Assign an investigation to a user if the user is the only committer.                                                                                           
+| 2     | Detect Broken File Heuristic | Assign an investigation to a user if the user is the only committer who changed the suspicious file. The suspicious file is the one which probably caused this failure. |
+| 3     | Default User Heuristic       | Assign an investigation to еру default responsible user.                                                                                                                 |
 | ...   | ...                          | ...                                                                                                                                                                    |
