@@ -1,3 +1,5 @@
+The plugin will apply the heuristics in the following order:
+
 | Order | Name                         | Description of Heuristic                                                                                                                                               |
 |-------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1     | Only One Committer Heuristic | Assign an investigation to a user if the user is the only committer.                                                                                           
